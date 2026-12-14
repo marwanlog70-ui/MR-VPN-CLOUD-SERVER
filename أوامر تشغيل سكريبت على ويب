@@ -1,1 +1,3 @@
-./mrvpn_tunnel_codespaces.sh
+git clone https://github.com/marwanlog70-ui/MR-VPN-CLOUD-SERVER.git && cd MR-VPN-CLOUD-SERVER && bash Scripts.sh
+
+cd MR-VPN-CLOUD-SERVER && bash Scripts.sh
